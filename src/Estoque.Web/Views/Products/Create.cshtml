@@ -1,0 +1,12 @@
+@{ ViewData["Title"] = "Novo produto"; }
+<h1>Novo produto</h1>
+<form asp-action="Create" method="post">
+@model Product
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="mb-3"><label asp-for="Name" class="form-label">Nome</label><input asp-for="Name" class="form-control" /><span asp-validation-for="Name" class="text-danger"></span></div>
+<div class="mb-3"><label asp-for="Price" class="form-label">Preço</label><input asp-for="Price" class="form-control" type="number" step="0.01" min="0" /></div>
+<div class="mb-3"><label asp-for="Quantity" class="form-label">Quantidade</label><input asp-for="Quantity" class="form-control" type="number" min="0" /></div>
+<div class="mb-3"><label asp-for="CategoryId" class="form-label">Categoria</label><select asp-for="CategoryId" asp-items="ViewBag.Categories" class="form-select"><option value="">Selecione</option></select></div>
+<button type="submit" class="btn btn-primary">Salvar</button> <a asp-action="Index" class="btn btn-secondary">Voltar</a>
+
+</form>

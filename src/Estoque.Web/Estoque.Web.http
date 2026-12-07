@@ -1,0 +1,33 @@
+@baseUrl = http://localhost:5000
+
+### Listar produtos
+GET {{baseUrl}}/api/Products
+
+### Criar produto (substitua CategoryId pelo ID de uma categoria existente)
+POST {{baseUrl}}/api/Products
+Content-Type: application/json
+
+{
+  "name": "Mouse",
+  "price": 59.90,
+  "quantity": 10,
+  "categoryId": 1
+}
+
+### Buscar produto por ID
+GET {{baseUrl}}/api/Products/1
+
+### Atualizar produto
+PUT {{baseUrl}}/api/Products/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Mouse sem fio",
+  "price": 79.90,
+  "quantity": 8,
+  "categoryId": 1
+}
+
+### Excluir produto
+DELETE {{baseUrl}}/api/Products/1
