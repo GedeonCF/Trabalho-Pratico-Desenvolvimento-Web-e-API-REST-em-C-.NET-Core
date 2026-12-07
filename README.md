@@ -3,7 +3,7 @@
 Trabalho prático de Desenvolvimento em C# e .NET Core — UNIPAM.
 
 ## Identificação
-- Aluno(a): Gedeon Custódio FAgundes 
+- Aluno(a): Gedeon Custódio Fagundes 
 - Domínio: Controle de estoque (Categoria 1:N Produto)
 
 ## Tecnologias
@@ -31,7 +31,6 @@ Na raiz da solução, execute:
 ```bash
 dotnet tool install --global dotnet-ef --version 10.0.0
 dotnet restore
-dotnet ef migrations add InitialCreate --project src/Estoque.Infrastructure --startup-project src/Estoque.Web --output-dir Migrations
 dotnet ef database update --project src/Estoque.Infrastructure --startup-project src/Estoque.Web
 ```
 
